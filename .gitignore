@@ -1,0 +1,54 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Packaging
+*.egg-info/
+pip-wheel-metadata/
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Logs
+*.log
+*.out
+*.err
+backend_logs.txt
+docker_error.txt
+backend/error_out.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.sock
+
+# Frontend (future additions)
+node_modules/
+build/
+
+# Uncomment if you want to keep datasets out of git
+# backend/data/
+# movies_metadata.csv
